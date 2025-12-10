@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Security Question</title>
+</head>
+<body>
+<h2>Answer Security Question</h2>
+<p>Question: {{ user.security_question }}</p>
+
+<form method="POST">
+    <input type="hidden" name="username_hidden" value="{{ user.username }}">
+    <input type="text" name="security_answer" placeholder="Your Answer" required>
+    <input type="password" name="new_password" placeholder="New Password" required>
+    <button type="submit">Reset Password</button>
+</form>
+</body>
+</html>

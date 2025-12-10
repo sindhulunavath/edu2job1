@@ -1,0 +1,141 @@
+[2025-11-27 12:22:00,638] WARNING in app_new: SECRET_KEY not set — generating a temporary key for this run.
+[2025-11-27 12:22:00,638] WARNING in app_new: SECRET_KEY not set — generating a temporary key for this run.
+[2025-11-27 12:22:00,648] WARNING in app_new: Set SECRET_KEY in .env for persistence.
+[2025-11-27 12:22:00,648] WARNING in app_new: Set SECRET_KEY in .env for persistence.
+[2025-11-27 12:22:00,660] CRITICAL in app_new: DATABASE_URL is not set. Please set DATABASE_URL in .env (e.g. sqlite:///database.db or mysql+pymysql://user:pass@host/db)
+[2025-11-27 12:22:00,660] CRITICAL in app_new: DATABASE_URL is not set. Please set DATABASE_URL in .env (e.g. sqlite:///database.db or mysql+pymysql://user:pass@host/db)
+[2025-11-27 12:51:32,271] INFO in app: Database connection OK
+[2025-11-27 12:51:32,271] INFO in app: Database connection OK
+[2025-11-27 12:51:32,350] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:51:32,350] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:51:32,853] INFO in app: Default admin created (admin/admin123)
+[2025-11-27 12:51:32,853] INFO in app: Default admin created (admin/admin123)
+[2025-11-27 12:51:32,873] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:51:32,873] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:51:32,887] INFO in app: Environment: development
+[2025-11-27 12:51:32,887] INFO in app: Environment: development
+[2025-11-27 12:51:32,973] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:51:32,973] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:51:33,076] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.31.181:8000
+[2025-11-27 12:51:33,078] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-11-27 12:51:33,084] INFO in _internal:  * Restarting with stat
+[2025-11-27 12:51:36,253] INFO in app: Database connection OK
+[2025-11-27 12:51:36,253] INFO in app: Database connection OK
+[2025-11-27 12:51:36,271] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:51:36,271] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:51:36,320] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:51:36,320] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:51:36,324] INFO in app: Environment: development
+[2025-11-27 12:51:36,324] INFO in app: Environment: development
+[2025-11-27 12:51:36,346] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:51:36,346] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:51:36,382] WARNING in _internal:  * Debugger is active!
+[2025-11-27 12:51:36,390] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-27 12:52:09,525] INFO in app: Database connection OK
+[2025-11-27 12:52:09,525] INFO in app: Database connection OK
+[2025-11-27 12:52:09,652] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:52:09,652] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:52:09,771] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:52:09,771] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:52:09,823] INFO in app: Environment: development
+[2025-11-27 12:52:09,823] INFO in app: Environment: development
+[2025-11-27 12:52:09,893] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:52:09,893] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:52:10,055] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.31.181:8000
+[2025-11-27 12:52:10,057] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-11-27 12:52:10,063] INFO in _internal:  * Restarting with stat
+[2025-11-27 12:52:15,393] INFO in app: Database connection OK
+[2025-11-27 12:52:15,393] INFO in app: Database connection OK
+[2025-11-27 12:52:15,455] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:52:15,455] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 12:52:15,564] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:52:15,564] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 12:52:15,589] INFO in app: Environment: development
+[2025-11-27 12:52:15,589] INFO in app: Environment: development
+[2025-11-27 12:52:15,713] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:52:15,713] INFO in app: Database: sqlite:///database.db
+[2025-11-27 12:52:15,774] WARNING in _internal:  * Debugger is active!
+[2025-11-27 12:52:15,783] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-27 14:17:37,549] INFO in _internal:  * Detected change in 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1\\app_new.py', reloading
+[2025-11-27 14:17:38,194] INFO in _internal:  * Restarting with stat
+[2025-11-27 14:17:42,003] INFO in app: Database connection OK
+[2025-11-27 14:17:42,003] INFO in app: Database connection OK
+[2025-11-27 14:17:42,032] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:17:42,032] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:17:42,111] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:17:42,111] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:17:42,119] INFO in app: Environment: development
+[2025-11-27 14:17:42,119] INFO in app: Environment: development
+[2025-11-27 14:17:42,217] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:17:42,217] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:17:42,266] WARNING in _internal:  * Debugger is active!
+[2025-11-27 14:17:42,279] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-27 14:18:21,463] INFO in _internal:  * Detected change in 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1\\.ipynb_checkpoints\\app_new-checkpoint.py', reloading
+[2025-11-27 14:18:21,774] INFO in _internal:  * Restarting with stat
+[2025-11-27 14:18:28,219] INFO in app: Database connection OK
+[2025-11-27 14:18:28,219] INFO in app: Database connection OK
+[2025-11-27 14:18:28,247] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:18:28,247] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:18:28,288] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:18:28,288] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:18:28,294] INFO in app: Environment: development
+[2025-11-27 14:18:28,294] INFO in app: Environment: development
+[2025-11-27 14:18:28,566] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:18:28,566] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:18:28,631] WARNING in _internal:  * Debugger is active!
+[2025-11-27 14:18:28,653] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-27 14:20:22,297] INFO in _internal:  * Detected change in 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1\\app_new.py', reloading
+[2025-11-27 14:20:22,614] INFO in _internal:  * Restarting with stat
+[2025-11-27 14:20:28,276] INFO in app: Database connection OK
+[2025-11-27 14:20:28,276] INFO in app: Database connection OK
+[2025-11-27 14:20:28,328] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:20:28,328] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:20:28,362] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:20:28,362] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:20:28,364] INFO in app: Environment: development
+[2025-11-27 14:20:28,364] INFO in app: Environment: development
+[2025-11-27 14:20:28,384] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:20:28,384] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:20:28,408] WARNING in _internal:  * Debugger is active!
+[2025-11-27 14:20:28,412] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-27 14:54:39,898] INFO in _internal:  * Detected change in 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1\\app_new.py', reloading
+[2025-11-27 14:54:40,482] INFO in _internal:  * Restarting with stat
+[2025-11-27 14:54:46,427] INFO in app: Database connection OK
+[2025-11-27 14:54:46,427] INFO in app: Database connection OK
+[2025-11-27 14:54:46,464] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:54:46,464] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-27 14:54:46,514] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:54:46,514] INFO in app: Edu2Job Server starting on port 8000
+[2025-11-27 14:54:46,520] INFO in app: Environment: development
+[2025-11-27 14:54:46,520] INFO in app: Environment: development
+[2025-11-27 14:54:46,658] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:54:46,658] INFO in app: Database: sqlite:///database.db
+[2025-11-27 14:54:46,695] WARNING in _internal:  * Debugger is active!
+[2025-11-27 14:54:46,715] INFO in _internal:  * Debugger PIN: 113-172-470
+[2025-11-28 11:27:19,686] INFO in app: Database connection OK
+[2025-11-28 11:27:19,686] INFO in app: Database connection OK
+[2025-11-28 11:27:20,638] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-28 11:27:20,638] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-28 11:27:20,825] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-11-28 11:27:20,826] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-11-29 18:46:05,812] INFO in app: Database connection OK
+[2025-11-29 18:46:05,812] INFO in app: Database connection OK
+[2025-11-29 18:46:06,183] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-29 18:46:06,183] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-29 18:46:06,394] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-11-29 18:46:06,396] INFO in _internal: [33mPress CTRL+C to quit[0m
+[2025-11-29 18:49:37,021] INFO in app: Database connection OK
+[2025-11-29 18:49:37,021] INFO in app: Database connection OK
+[2025-11-29 18:49:37,061] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-29 18:49:37,061] ERROR in app: Searched paths: ['C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop', 'C:\\Users\\chara\\OneDrive\\Desktop\\edu2job1', '/app']
+[2025-11-29 18:49:37,176] INFO in _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2025-11-29 18:49:37,178] INFO in _internal: [33mPress CTRL+C to quit[0m

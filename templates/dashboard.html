@@ -1,0 +1,278 @@
+{% extends "base_dashboard.html" %}
+
+{% block title %}Dashboard - Edu2Job{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h2>Welcome, {{ user.username }}!</h2>
+
+        <!-- Career Prediction Form -->
+        <div class="card">
+            <h3>Career Prediction</h3>
+            <form method="POST" action="{{ url_for('dashboard') }}">
+
+                <div class="form-group">
+                    <label>Degree</label>
+                    <input type="text" name="Degree" value="{{ user.degree or '' }}" placeholder="Enter your degree" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Major</label>
+                    <input type="text" name="Major" value="{{ user.major or '' }}" placeholder="Enter your major" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Specialization</label>
+                    <input type="text" name="Specialization" value="{{ user.specialization or '' }}" placeholder="Enter your specialization" required>
+                </div>
+
+                <div class="form-group">
+                    <label>CGPA</label>
+                    <input type="number" step="0.01" name="CGPA" value="{{ user.cgpa or '' }}" placeholder="Enter your CGPA" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Skills (comma separated)</label>
+                    <input type="text" name="Skills" value="{{ user.skills or '' }}" placeholder="Enter your skills" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Certifications</label>
+                    <input type="text" name="Certification" value="{{ user.certification or '' }}" placeholder="Enter your certifications">
+                </div>
+
+                <div class="form-group">
+                    <label>Years of Experience</label>
+                    <input type="number" step="0.1" name="YearsOfExperience" value="{{ user.experience or 0 }}" placeholder="Enter experience in years">
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Industry</label>
+                    <input type="text" name="PreferredIndustry" value="{{ user.preferred_industry or '' }}" placeholder="Enter preferred industry">
+                </div>
+
+                <button type="submit" class="btn-main">Get Job Recommendations</button>
+            </form>
+        </div>
+
+        {% if recommended_jobs %}
+        <!-- Recommendations Section -->
+        <div class="prediction-results">
+            <h3>Recommended Jobs</h3>
+            <div class="job-cards">
+                {% for job in recommended_jobs %}
+                <div class="job-card">
+                    <h4>{{ job.role }}</h4>
+                    <p>{{ job.prob }}%</p>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts">
+                {% if prob_bar_chart %}
+                <div class="chart-container">
+                    <h4>Bar Chart</h4>
+                    <img src="{{ url_for('static', filename='charts/' ~ prob_bar_chart) }}" alt="Bar Chart">
+                </div>
+                {% endif %}
+
+                <div class="chart-container">
+                    <h4>Pie Chart</h4>
+                    <canvas id="pieChart"></canvas>
+                </div>
+
+                <!-- Chart.js -->
+                <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+                <script>
+                    const ctx = document.getElementById('pieChart').getContext('2d');
+                    const pieChart = new Chart(ctx, {
+                        type: 'pie',
+                        data: {
+                            labels: [{% for job in recommended_jobs %}'{{ job.role }}'{% if not loop.last %}, {% endif %}{% endfor %}],
+                            datasets: [{
+                                label: 'Job Probabilities',
+                                data: [{% for job in recommended_jobs %}{{ job.prob }}{% if not loop.last %}, {% endif %}{% endfor %}],
+                                backgroundColor: [
+                                    {% for i in range(recommended_jobs|length) %}
+                                        'hsl({{ i * (360 / recommended_jobs|length) }}, 70%, 60%)'{% if not loop.last %}, {% endif %}
+                                    {% endfor %}
+                                ],
+                                borderWidth: 1
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: {
+                                legend: {
+                                    position: 'bottom',
+                                    labels: {
+                                        boxWidth: 20,
+                                        padding: 10
+                                    }
+                                },
+                                tooltip: {
+                                    callbacks: {
+                                        label: function(context) {
+                                            return context.label + ': ' + context.raw + '%';
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    });
+                </script>
+            </div>
+        </div>
+        {% endif %}
+    </main>
+</div>
+
+<!-- Styles -->
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #1976d2;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    text-align: center;
+    font-size: 24px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background: #1565c0;
+}
+
+.sidebar a.logout {
+    background: #d32f2f;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+/* Form elements */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.btn-main {
+    width: 100%;
+    padding: 12px;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-main:hover {
+    background: #1565c0;
+}
+
+/* Predictions */
+.prediction-results {
+    margin-top: 30px;
+}
+
+.job-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.job-card {
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    flex: 1 1 150px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Charts */
+.charts {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.chart-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    flex: 1 1 300px;
+    text-align: center;
+}
+
+.chart-container img, .chart-container canvas {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+</style>
+{% endblock %}

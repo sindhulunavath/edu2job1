@@ -1,0 +1,123 @@
+{% extends "base_dashboard.html" %}
+{% block title %}Edit Profile - Edu2Job{% endblock %}
+
+{% block content %}
+<div class="main-content">
+    
+    <div class="edit-card">
+        <h2>✏️ Edit Profile</h2>
+
+        <form method="POST" class="edit-form">
+
+            <div class="form-group">
+                <label>Degree</label>
+                <input type="text" name="degree" value="{{ profile.degree }}" required>
+            </div>
+
+            <div class="form-group">
+                <label>Major</label>
+                <input type="text" name="major" value="{{ profile.major }}">
+            </div>
+
+            <div class="form-group">
+                <label>Specialization</label>
+                <input type="text" name="specialization" value="{{ profile.specialization }}">
+            </div>
+
+            <div class="form-group">
+                <label>CGPA</label>
+                <input type="number" step="0.01" name="cgpa" value="{{ profile.cgpa }}">
+            </div>
+
+            <div class="form-group">
+                <label>Skills (comma separated)</label>
+                <input type="text" name="skills" value="{{ profile.skills }}">
+            </div>
+
+            <div class="form-group">
+                <label>Certifications</label>
+                <input type="text" name="certification" value="{{ profile.certification }}">
+            </div>
+
+            <div class="form-group">
+                <label>Years of Experience</label>
+                <input type="number" step="0.1" name="years_of_experience" value="{{ profile.years_of_experience }}">
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Industry</label>
+                <input type="text" name="preferred_industry" value="{{ profile.preferred_industry }}">
+            </div>
+
+            <button type="submit" class="btn-save">Save Changes</button>
+
+        </form>
+    </div>
+
+</div>
+
+<style>
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Card styling */
+.edit-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+.edit-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1976d2;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #b0bec5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 4px rgba(25, 118, 210, 0.4);
+}
+
+/* Save button */
+.btn-save {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #1565c0;
+}
+</style>
+
+{% endblock %}

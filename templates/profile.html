@@ -1,0 +1,93 @@
+{% extends "base_dashboard.html" %}
+
+{% block title %}Profile - Edu2Job{% endblock %}
+
+{% block content %}
+<div class="main-content">
+
+    <div class="profile-card">
+        <h2>👤 Your Profile</h2>
+
+        <div class="profile-grid">
+            <p><strong>Username:</strong> {{ user.username }}</p>
+            <p><strong>Email:</strong> {{ user.email }}</p>
+            <p><strong>Degree:</strong> {{ user.degree }}</p>
+            <p><strong>Major:</strong> {{ user.major }}</p>
+            <p><strong>Specialization:</strong> {{ user.specialization }}</p>
+            <p><strong>CGPA:</strong> {{ user.cgpa }}</p>
+            <p><strong>Skills:</strong> {{ user.skills }}</p>
+            <p><strong>Certification:</strong> {{ user.certification }}</p>
+            <p><strong>Experience:</strong> {{ user.experience }}</p>
+            <p><strong>Preferred Industry:</strong> {{ user.preferred_industry }}</p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="action-buttons">
+            <a href="{{ url_for('edit_profile') }}" class="btn-edit">✏️ Edit Profile</a>
+            <a href="{{ url_for('settings') }}" class="btn-settings">⚙️ Settings</a>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Container fixed with dashboard layout */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Profile Card */
+.profile-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 700px;
+}
+
+/* Profile content grid */
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 25px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.profile-grid p strong {
+    color: #1976d2;
+}
+
+/* Action buttons */
+.action-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-edit, .btn-settings {
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+}
+
+.btn-edit {
+    background: #1976d2;
+}
+
+.btn-edit:hover {
+    background: #1565c0;
+}
+
+.btn-settings {
+    background: #455a64;
+}
+
+.btn-settings:hover {
+    background: #37474f;
+}
+</style>
+
+{% endblock %}

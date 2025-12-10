@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Prediction Result - Edu2Job</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background:#f4f4f4;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        margin:0;
+    }
+
+    .container {
+        background:white;
+        padding:30px 40px;
+        border-radius:10px;
+        width:420px;
+        box-shadow:0 0 15px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    h1 {
+        margin-bottom:25px;
+        color:#333;
+    }
+
+    .result-box {
+        background:#e6ffe6;
+        border-left:6px solid green;
+        padding:15px;
+        font-size:18px;
+        border-radius:5px;
+        margin-bottom:20px;
+        color:#003300;
+    }
+
+    button {
+        padding:12px 20px;
+        font-size:16px;
+        background:green;
+        color:white;
+        border:none;
+        border-radius:5px;
+        cursor:pointer;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background:darkgreen;
+    }
+
+    a {
+        text-decoration:none;
+        color:white;
+        display:block;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Predicted Job Role</h1>
+
+    <div class="result-box">
+        <strong>{{ prediction }}</strong>
+    </div>
+
+    <button><a href="{{ url_for('dashboard') }}">Predict Again</a></button>
+    <button style="background:#555;"><a href="{{ url_for('login_form') }}">Logout</a></button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+{% extends "base_dashboard.html" %}
+{% block title %}Settings - Edu2Job{% endblock %}
+
+{% block content %}
+<div class="main-content">
+    
+    <div class="settings-card">
+        <h2>⚙️ Settings</h2>
+
+        <form method="POST" class="settings-form">
+
+            <div class="form-group">
+                <label>Change Email</label>
+                <input type="email" name="email" value="{{ user.email }}" required>
+            </div>
+
+            <div class="form-group">
+                <label>New Password</label>
+                <input type="password" name="new_password" placeholder="Enter new password">
+            </div>
+
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" name="confirm_password" placeholder="Confirm new password">
+            </div>
+
+            <button type="submit" class="btn-save">Save Settings</button>
+
+        </form>
+    </div>
+
+</div>
+
+<style>
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Card styling */
+.settings-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 650px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form styling */
+.settings-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1976d2;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #b0bec5;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 4px rgba(25, 118, 210, 0.4);
+}
+
+/* Save button */
+.btn-save {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #1565c0;
+}
+</style>
+
+{% endblock %}

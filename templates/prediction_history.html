@@ -1,0 +1,69 @@
+{% extends "base_dashboard.html" %}
+
+{% block title %}Prediction History - Edu2Job{% endblock %}
+
+{% block content %}
+<div class="main-content">
+    <h2>{{ user.username }}'s Prediction History</h2>
+
+    {% if predictions %}
+    <div class="prediction-history">
+        {% for p in predictions %}
+        <div class="prediction-card">
+            <h4>Prediction Date: {{ p.date.strftime('%d %b %Y, %H:%M') }}</h4>
+            
+            <div class="prediction-details">
+                <div>
+                    <strong>Input Data:</strong>
+                    <ul>
+                        {% for key, value in p.input_data.items() %}
+                        <li>{{ key }}: {{ value }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+
+                <div>
+                    <strong>Predicted Jobs:</strong>
+                    <ul>
+                        {% for job in p.predicted_jobs %}
+                        <li>{{ job.role }} - {{ job.prob }}%</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p>No predictions yet.  
+       Go to <a href="{{ url_for('dashboard') }}">Dashboard</a> to make predictions.</p>
+    {% endif %}
+</div>
+
+<style>
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.prediction-card {
+    background: #e3f2fd;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.prediction-details {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.prediction-details ul {
+    list-style: none;
+    padding: 0;
+}
+</style>
+
+{% endblock %}
